@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tiny Ride — Privacy Policy</title>
+  <style>
+    :root {
+      --bg: #0f1b28;
+      --card: #18293b;
+      --text: #eef4fa;
+      --muted: #b0c4d8;
+      --accent: #ffca28;
+      --border: #2c4764;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 24px 16px;
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    main {
+      max-width: 780px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 28px;
+    }
+    h1 { color: var(--accent); margin-top: 0; }
+    h2 { color: #81d4fa; margin-top: 24px; }
+    p, li { color: var(--muted); }
+    code { background: #101e2c; padding: 2px 6px; border-radius: 6px; color: #ffd54f; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Tiny Ride — Privacy Policy / Maxfiylik Siyosati</h1>
+    <p><strong>Effective Date:</strong> November 30, 2026</p>
+    <p>
+      This Privacy Policy explains how <strong>Tiny Ride</strong> ("the Game") handles information when you play on Android or Web.
+    </p>
+
+    <h2>1. Information We Collect</h2>
+    <ul>
+      <li><strong>Player Identifier (<code>device_id</code>):</strong> A pseudonymous generated identifier (or hashed device ID) used solely to preserve your cloud save, vehicle upgrades, and leaderboard rankings.</li>
+      <li><strong>Display Name (<code>username</code>):</strong> An optional nickname you choose in the Garage for public leaderboard display.</li>
+      <li><strong>Gameplay Progress:</strong> Best distance, best score, coin balance, unlocked vehicles, and upgrade levels.</li>
+    </ul>
+
+    <h2>2. Third-Party Services</h2>
+    <ul>
+      <li>
+        <strong>Supabase (Cloud Save &amp; Leaderboards):</strong> Gameplay progress and leaderboard entries are stored securely using Supabase (PostgreSQL). See
+        <a href="https://supabase.com/privacy" target="_blank" rel="noopener noreferrer" style="color:#81d4fa;">Supabase Privacy Policy</a>.
+      </li>
+      <li>
+        <strong>Google AdMob (Advertising):</strong> The Game displays Banner, Interstitial, and optional Rewarded video ads via Google AdMob. AdMob may collect device advertising identifiers, IP address, and interaction diagnostics to serve and measure ads. See
+        <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer" style="color:#81d4fa;">Google Privacy Policy</a>.
+      </li>
+    </ul>
+
+    <h2>3. Local Storage &amp; Offline Play</h2>
+    <p>
+      Your progress is saved locally in encrypted format (<code>save_data.bin</code> on mobile/desktop or browser <code>localStorage</code> UUID on Web) so the Game works fully offline without requiring an internet connection.
+    </p>
+
+    <h2>4. Data Retention &amp; Deletion</h2>
+    <p>
+      You may request deletion of your cloud profile and leaderboard records at any time by contacting the developer with your in-game Player ID (visible in Settings) at:
+      <strong>support@tinyride-game.example</strong>
+    </p>
+
+    <h2>5. Children's Privacy</h2>
+    <p>
+      The Game does not knowingly collect personally identifiable information (such as real names, emails, or phone numbers) from children under 13.
+    </p>
+  </main>
+</body>
+</html>

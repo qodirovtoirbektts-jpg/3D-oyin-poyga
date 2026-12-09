@@ -1,0 +1,6 @@
+{
+  "name": "Tiny Ride 3D",
+  "description": "Physics arcade 3D off-road racing game with destructible terrain, convertible vehicles, and global leaderboards.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
